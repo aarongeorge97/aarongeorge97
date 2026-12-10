@@ -1,6 +1,31 @@
 # Hi, I'm Aaron George
 
+Founder of SupplyNow · AI product builder for food, logistics and supply chain · Forbes 30 Under 30 Cleveland · Techstars
+
 I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code** and its claims **verifiable**.
+
+## The operating record
+
+I founded **SupplyNow** (Oct 2021 – Sep 2026): an AI platform plus a cold-chain logistics network for food distribution, grown from a 2-store pilot to 9 markets in 4 states. Every agent drafted; a person approved before money or product moved.
+
+| What | Result | Basis |
+|------|--------|-------|
+| Order volume | **$1M a month** (~$12M annualized) | 2026 average, nearly 400 end users ordering about weekly |
+| Stockout leakage | **6% → 2%** | where the agents were adopted; stockouts caught 2–3 days earlier |
+| Human approval of agent-drafted carts | **88%** | average, whenever a person reviewed |
+| Time given back | **100+ hours a week** | 18 branch staff and 5 regional and national leaders |
+| Margin from dynamic pricing | **~+7 points** (up to +10) | average across key accounts, 5 variables |
+| Fleet spend | **−30%+** | average monthly spend, 2026 vs 2025 |
+| Customer retention | **93%** | average |
+| Internal cost · AI token use | **−14% · −29%** | same volume, 2025 average → 2026 average, prorated |
+| Revenue | **+116%** | Jan–Apr 2026 |
+| Capital | **$2.5M+ raised** | plus $1.5M in non-dilutive competitive grants |
+
+## Recent client work (2026)
+
+- **Restaurant check-in app, restored** — reviewed 2,340 lines, rebuilt 42 files, recovered 201 guest check-ins and 24 reviews; 0 double-bookings in a 40-guest end-to-end test.
+- **Specialty manufacturer, operations and patent strategy** — average monthly costs −6% (2026 vs 2025), ~75 hours a month of admin time offset, 5 new key prospects and 1 new customer in 6 months, $25K saved on early patent work.
+- **School-meals manufacturer (SupplyNow client)** — $350K+ a year saved by year two, 6 refrigerated box trucks retired, 15+ staff hours a week freed.
 
 ## Start here
 
@@ -16,7 +41,7 @@ I build AI agents that run inside real operations, where a wrong message reaches
 
 ## Private work (details withheld)
 
-This runs in production at a food-logistics company. The code and data are confidential, so there are no repos. What I can say:
+This ran in production at SupplyNow. The code and data are confidential, so there are no public repos. What I can say:
 
 - **Operations platform driven by Claude Code agents.** One registry, one template and one builder generate per-counterparty internal modules from live routing data. A human-owned contract (`CLAUDE.md`) sets what agents may and may not do, and every job ends in a structured handoff.
 - **Guarded publishing.** Internal pages are linted for personal data, secrets and financial figures, then deployed only to access-controlled previews. A smoke-test suite gates every demo.
