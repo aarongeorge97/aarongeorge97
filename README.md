@@ -8,11 +8,13 @@
   <b>Founder of SupplyNow</b> · AI product builder for food, logistics and supply chain · Forbes 30 Under 30 Cleveland · Techstars
 </p>
 
-<p align="center"><a href="https://aarongeorge97.github.io"><b>Site</b></a> · Write-ups: <a href="https://aarongeorge97.github.io/writing/the-number-to-believe.html"><b>100% on the set I tuned, 76% on the one I didn't</b></a> · <a href="https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html"><b>The layer that never ran</b></a></p>
+<p align="center"><a href="https://aarongeorge97.github.io"><b>Site</b></a> · <a href="https://aarongeorge97.github.io/play/"><b>Try the injection scanner live in your browser</b></a></p>
+
+<p align="center">Write-ups: <a href="https://aarongeorge97.github.io/writing/trojan-source-in-my-own-scanner.html"><b>My scanner had invisible characters in its own source</b></a> · <a href="https://aarongeorge97.github.io/writing/graders-that-must-fail.html"><b>Before you trust an eval, make it fail</b></a> · <a href="https://aarongeorge97.github.io/writing/the-number-to-believe.html"><b>100% on the set I tuned, 76% on the one I didn't</b></a> · <a href="https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html"><b>The layer that never ran</b></a></p>
 
 I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code**, its behaviour **measurable**, and its claims **verifiable**.
 
-<p align="center"><img src="assets/evidence.svg" alt="290 tests passing, 82 injected bugs caught, 7 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
+<p align="center"><img src="assets/evidence.svg" alt="291 tests passing, 82 injected bugs caught, 7 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
 
 ## Now
 
@@ -63,7 +65,7 @@ Six small repos that fit together. Each works alone, each says what was checked 
 | [**claude-code-hooks-guard**](https://github.com/aarongeorge97/claude-code-hooks-guard) | A `PreToolUse` hook, installable as a Claude Code plugin. Parses compound shell commands (`&&`, `$()`, `bash -c`, `npx`) and says what static analysis cannot see | 50 |
 | [**ops-agent-reference**](https://github.com/aarongeorge97/ops-agent-reference) | A reference agent on the Claude Agent SDK: three permission layers that must agree, a hook that fails closed, drafts only, a stop gate that demands a handoff. Run live twice | 51 |
 | [**agent-eval-harness**](https://github.com/aarongeorge97/agent-eval-harness) | "Does the agent follow the rule?" Every scenario ships a passing and a failing reference, so the graders are tested before any score is trusted. Wilson intervals | 36 |
-| [**injection-guard**](https://github.com/aarongeorge97/injection-guard) | Scans and fences prompt injection in what an agent reads. Leads with the untouched holdout (80%), not the tuned set (100%) | 32 |
+| [**injection-guard**](https://github.com/aarongeorge97/injection-guard) | Scans and fences prompt injection in what an agent reads. Leads with the untouched holdout (80%), not the tuned set (100%) | 33 |
 | [**cc-session-stats**](https://github.com/aarongeorge97/cc-session-stats) | Usage statistics from your own Claude Code transcripts. Sentinel strings must never reach any output | 26 |
 
 ## What broke, and what I changed
