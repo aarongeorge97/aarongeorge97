@@ -19,11 +19,11 @@ I build AI agents that run inside real operations, where a wrong message reaches
 <!-- NOW:START -->
 | Latest releases | Latest changes |
 |---|---|
-| [cc-session-stats v0.1.0](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.0) · today | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Add how-it-works diagram, changelog · today |
-| [injection-guard v0.1.0](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.0) · today | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** Initial release: injection-guard (synthetic data) · today |
-| [agent-eval-harness v0.1.0](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.0) · today | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Initial release: agent-eval-harness (synthetic data) · today |
-| [ops-agent-reference v0.1.0](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.0) · today | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Add how-it-works diagram, changelog and security policy · today |
-| [claude-code-hooks-guard v0.2.0](https://github.com/aarongeorge97/claude-code-hooks-guard/releases/tag/v0.2.0) · today | **[claude-code-hooks-guard](https://github.com/aarongeorge97/claude-code-hooks-guard)** Add how-it-works diagram, changelog and security policy · today |
+| [cc-session-stats v0.1.0](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.0) · today | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Visuals: white background in every theme, brand palette · today |
+| [injection-guard v0.1.0](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.0) · today | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** Visuals: white background in every theme, brand palette · today |
+| [agent-eval-harness v0.1.0](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.0) · today | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Visuals: white background in every theme, brand palette · today |
+| [ops-agent-reference v0.1.0](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.0) · today | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Visuals: white background in every theme, brand palette · today |
+| [claude-code-hooks-guard v0.2.0](https://github.com/aarongeorge97/claude-code-hooks-guard/releases/tag/v0.2.0) · today | **[claude-code-hooks-guard](https://github.com/aarongeorge97/claude-code-hooks-guard)** Visuals: white background in every theme, brand palette · today |
 
 <sub>Updated Dec 10, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
 <!-- NOW:END -->
