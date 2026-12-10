@@ -8,7 +8,7 @@
   <b>Founder of SupplyNow</b> · AI product builder for food, logistics and supply chain · Forbes 30 Under 30 Cleveland · Techstars
 </p>
 
-<p align="center"><a href="https://aarongeorge97.github.io"><b>Site</b></a> · <a href="https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html"><b>Latest write-up: the layer that never ran</b></a></p>
+<p align="center"><a href="https://aarongeorge97.github.io"><b>Site</b></a> · Write-ups: <a href="https://aarongeorge97.github.io/writing/the-number-to-believe.html"><b>100% on the set I tuned, 76% on the one I didn't</b></a> · <a href="https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html"><b>The layer that never ran</b></a></p>
 
 I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code**, its behaviour **measurable**, and its claims **verifiable**.
 
