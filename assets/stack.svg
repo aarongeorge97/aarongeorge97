@@ -2,16 +2,15 @@
   <title id="t">The agent-safety stack</title>
   <desc id="d">Six repos in a loop: write the rules, enforce them, wire them into an agent, test the model follows them, watch what it reads, see what happened.</desc>
   <style>
-    .bg{fill:#ffffff}.card{fill:#f4faf6;stroke:#cfe3d6;stroke-width:1.5}
-    .n{font:700 17px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#0f2a1d}
-    .v{font:600 11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1.4px;fill:#1f7a4d}
-    .m{font:500 13px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#4b5f54}
-    .arrow{fill:none;stroke:#1f7a4d;stroke-width:2;stroke-dasharray:6 8;animation:a 1.6s linear infinite}
-    .loop{fill:none;stroke:#ff6b57;stroke-width:2;stroke-dasharray:4 8;animation:a 3s linear infinite}
+    .bg{fill:#ffffff}.card{fill:#faf8f4;stroke:#e6dccb;stroke-width:1.5}
+    .n{font:700 17px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#1b1b1b}
+    .v{font:600 11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1.4px;fill:#8a6d3b}
+    .m{font:500 13px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#6b6b6b}
+    .arrow{fill:none;stroke:#8a6d3b;stroke-width:2;stroke-dasharray:6 8;animation:a 1.6s linear infinite}
+    .loop{fill:none;stroke:#b4493a;stroke-width:2;stroke-dasharray:4 8;animation:a 3s linear infinite}
     .card{animation:rise .7s ease-out both}
     @keyframes a{to{stroke-dashoffset:-28}}
     @keyframes rise{from{opacity:0;transform:translateY(8px)}}
-    @media (prefers-color-scheme:dark){.bg{fill:#0d1117}.card{fill:#111c16;stroke:#21402f}.n{fill:#e6f2ea}.m{fill:#9fb3a8}.v{fill:#7fd19f}}
     @media (prefers-reduced-motion:reduce){.arrow,.loop,.card{animation:none}}
   </style>
   <rect class="bg" width="1200" height="250" rx="18"/>

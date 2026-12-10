@@ -2,13 +2,12 @@
   <title id="t">Evidence across the public repos</title>
   <desc id="d">290 tests, 82 injected bugs caught, 2 live agent runs, 0 runtime dependencies in the safety core, 6 failures found and published.</desc>
   <style>
-    .bg{fill:#ffffff}.cell{fill:#f4faf6}
-    .big{font:800 44px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#0f2a1d}
-    .lab{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1.3px;fill:#4b5f54}
-    .bar{fill:#c6f36b;transform-origin:left;transform-box:fill-box;animation:g 1.4s cubic-bezier(.2,.7,.2,1) both}
-    .c{fill:#ff6b57}
+    .bg{fill:#ffffff}.cell{fill:#faf8f4}
+    .big{font:800 44px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#1b1b1b}
+    .lab{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1.3px;fill:#6b6b6b}
+    .bar{fill:#d9c29a;transform-origin:left;transform-box:fill-box;animation:g 1.4s cubic-bezier(.2,.7,.2,1) both}
+    .c{fill:#b4493a}
     @keyframes g{from{transform:scaleX(0)}}
-    @media (prefers-color-scheme:dark){.bg{fill:#0d1117}.cell{fill:#111c16}.big{fill:#e6f2ea}.lab{fill:#9fb3a8}}
     @media (prefers-reduced-motion:reduce){.bar{animation:none}}
   </style>
   <rect class="bg" width="1200" height="170" rx="18"/>
