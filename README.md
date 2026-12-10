@@ -12,7 +12,7 @@
 
 I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code**, its behaviour **measurable**, and its claims **verifiable**.
 
-<p align="center"><img src="assets/evidence.svg" alt="290 tests passing, 82 injected bugs caught, 6 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
+<p align="center"><img src="assets/evidence.svg" alt="290 tests passing, 82 injected bugs caught, 7 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
 
 ## Now
 
@@ -53,7 +53,7 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026): an AI platform plus a cold-chai
 
 ## The agent-safety stack
 
-Six small repos that fit together. Each works alone, each says what was checked and what was not.
+Six small repos that fit together. Each works alone, each says what was checked and what was not. All six run OpenSSF Scorecard and CodeQL, pin every Action to a commit, and ship releases with signed build provenance.
 
 <p align="center"><img src="assets/stack.svg" alt="Write the rules, enforce them, wire them into an agent, measure whether the model follows them, watch what it reads, observe what happened" width="100%"></p>
 
@@ -78,6 +78,7 @@ The stories behind the numbers. Every one is written up in the repo it happened 
 | 4 | Timing adversarial input found a **denial-of-service bug** in my own scanner | Fixed; pathological inputs run in child processes with a hard limit |
 | 5 | I ran my own audit skill on my own API and **graded it D**: advertised tenant isolation was not applied | Corrected the README and published the audit |
 | 6 | Mutation checks showed **surviving bugs** in tests I trusted | Stronger tests each time, never a looser claim |
+| 7 | Adding a linter showed my **injection scanner's own source** held invisible bidi characters: the "Trojan Source" pattern it exists to catch | Rewrote them as visible escapes, values byte-identical; the linter now runs in CI |
 
 ## Other projects
 
