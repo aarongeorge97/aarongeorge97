@@ -12,6 +12,20 @@ I build AI agents that run inside real operations, where a wrong message reaches
 
 <p align="center"><img src="assets/evidence.svg" alt="290 tests passing, 82 injected bugs caught, 6 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
 
+## Now
+
+<!-- NOW:START -->
+| Latest releases | Latest changes |
+|---|---|
+| [cc-session-stats v0.1.0](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.0) · today | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Add how-it-works diagram, changelog · today |
+| [injection-guard v0.1.0](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.0) · today | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** Initial release: injection-guard (synthetic data) · today |
+| [agent-eval-harness v0.1.0](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.0) · today | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Initial release: agent-eval-harness (synthetic data) · today |
+| [ops-agent-reference v0.1.0](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.0) · today | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Add how-it-works diagram, changelog and security policy · today |
+| [claude-code-hooks-guard v0.2.0](https://github.com/aarongeorge97/claude-code-hooks-guard/releases/tag/v0.2.0) · today | **[claude-code-hooks-guard](https://github.com/aarongeorge97/claude-code-hooks-guard)** Add how-it-works diagram, changelog and security policy · today |
+
+<sub>Updated Dec 10, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
+<!-- NOW:END -->
+
 ## The operating record
 
 I founded **SupplyNow** (Oct 2021 – Sep 2026): an AI platform plus a cold-chain logistics network for food distribution, grown from a 2-store pilot to 9 markets in 4 states. Every agent drafted; a person approved before money or product moved.
