@@ -8,6 +8,8 @@
   <b>Founder of SupplyNow</b> · AI product builder for food, logistics and supply chain · Forbes 30 Under 30 Cleveland · Techstars
 </p>
 
+<p align="center"><a href="https://aarongeorge97.github.io"><b>Site</b></a> · <a href="https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html"><b>Latest write-up: the layer that never ran</b></a></p>
+
 I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code**, its behaviour **measurable**, and its claims **verifiable**.
 
 <p align="center"><img src="assets/evidence.svg" alt="290 tests passing, 82 injected bugs caught, 6 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
