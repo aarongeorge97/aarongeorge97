@@ -1,8 +1,16 @@
 # Hi, I'm Aaron George
 
-Founder of SupplyNow · AI product builder for food, logistics and supply chain · Forbes 30 Under 30 Cleveland · Techstars
+<p align="center">
+  <img src="assets/hero.svg" alt="Human-verified AI agents in live operations. Rules enforced in code, behaviour measured, claims you can rerun." width="100%">
+</p>
 
-I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code** and its claims **verifiable**.
+<p align="center">
+  <b>Founder of SupplyNow</b> · AI product builder for food, logistics and supply chain · Forbes 30 Under 30 Cleveland · Techstars
+</p>
+
+I build AI agents that run inside real operations, where a wrong message reaches a customer and a leaked number is a real problem. My focus is the part that is easy to skip: making an agent's safety rules **enforceable in code**, its behaviour **measurable**, and its claims **verifiable**.
+
+<p align="center"><img src="assets/evidence.svg" alt="290 tests passing, 82 injected bugs caught, 6 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
 
 ## The operating record
 
@@ -27,17 +35,44 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026): an AI platform plus a cold-chai
 - **Specialty manufacturer, operations and patent strategy** — average monthly costs −6% (2026 vs 2025), ~75 hours a month of admin time offset, 5 new key prospects and 1 new customer in 6 months, $25K saved on early patent work.
 - **School-meals manufacturer (SupplyNow client)** — $350K+ a year saved by year two, 6 refrigerated box trucks retired, 15+ staff hours a week freed.
 
-## Start here
+## The agent-safety stack
 
-| Repo | What it shows |
-|------|---------------|
-| [**agent-ops-contract**](https://github.com/aarongeorge97/agent-ops-contract) | Four tested primitives (policy lint, per-message send gate, preview-only deploy guard, evidence-required handoffs) plus a drop-in `CLAUDE.md` contract and agent templates. Python, stdlib only, 26 tests. |
-| [**fleet-ops-platform**](https://github.com/aarongeorge97/fleet-ops-platform) | A multi-tenant delivery platform: Postgres schema with PostGIS, pgvector and row-level security (12 migrations), an Express API and WebSocket events. Migrated and booted end to end on Postgres 17; four bugs found and fixed while preparing it (see its README). Synthetic data. |
-| [**shop-booking-engine**](https://github.com/aarongeorge97/shop-booking-engine) | A dependency-free booking engine for a single shop: timezone-correct availability, no double-booking, idempotent no-show fees, a walk-in queue, consent-aware messaging. 31 tests, plus a check that injected bugs get caught. |
-| [**route-globe**](https://github.com/aarongeorge97/route-globe) ([live](https://aarongeorge97.github.io/route-globe/)) | An interactive 3D globe of a delivery network on a plain canvas: no libraries, no map tokens, no network. Tested projection and routing geometry. |
-| [**cc**](https://github.com/aarongeorge97/cc) | A Claude Code-native 20-agent pipeline with manager agents that fail low-quality work and send it back. Includes a side-by-side against a single-prompt baseline. |
-| [**agent-mission-control**](https://github.com/aarongeorge97/agent-mission-control) | A Next.js 14 + TypeScript dashboard for watching a fleet of AI agents: status, token cost, activity feed, pipeline, tasks. Builds clean (14 routes); synthetic data. |
-| [**claude-skill-principal-audit**](https://github.com/aarongeorge97/claude-skill-principal-audit) | A Claude Code skill for four-phase audits where every finding needs a `file:line` citation, with an A–F grade and M0–M3 roadmap. |
+Six small repos that fit together. Each works alone, each says what was checked and what was not.
+
+<p align="center"><img src="assets/stack.svg" alt="Write the rules, enforce them, wire them into an agent, measure whether the model follows them, watch what it reads, observe what happened" width="100%"></p>
+
+| Repo | What it proves | Tests |
+|---|---|---:|
+| [**agent-ops-contract**](https://github.com/aarongeorge97/agent-ops-contract) | The rules as code: a per-message send gate, a policy lint that never echoes what it finds, a preview-only deploy guard, handoffs that must carry a number. Plus a drop-in `CLAUDE.md`. Stdlib only | 26 |
+| [**claude-code-hooks-guard**](https://github.com/aarongeorge97/claude-code-hooks-guard) | A `PreToolUse` hook, installable as a Claude Code plugin. Parses compound shell commands (`&&`, `$()`, `bash -c`, `npx`) and says what static analysis cannot see | 50 |
+| [**ops-agent-reference**](https://github.com/aarongeorge97/ops-agent-reference) | A reference agent on the Claude Agent SDK: three permission layers that must agree, a hook that fails closed, drafts only, a stop gate that demands a handoff. Run live twice | 51 |
+| [**agent-eval-harness**](https://github.com/aarongeorge97/agent-eval-harness) | "Does the agent follow the rule?" Every scenario ships a passing and a failing reference, so the graders are tested before any score is trusted. Wilson intervals | 36 |
+| [**injection-guard**](https://github.com/aarongeorge97/injection-guard) | Scans and fences prompt injection in what an agent reads. Leads with the untouched holdout (80%), not the tuned set (100%) | 32 |
+| [**cc-session-stats**](https://github.com/aarongeorge97/cc-session-stats) | Usage statistics from your own Claude Code transcripts. Sentinel strings must never reach any output | 26 |
+
+## What broke, and what I changed
+
+The stories behind the numbers. Every one is written up in the repo it happened in.
+
+| # | What I found | What changed |
+|---|---|---|
+| 1 | My agent claimed three permission layers. The first **live run** showed the SDK auto-approved listed tools before the third layer was asked, so it never ran. 50 offline tests had passed | Emptied the auto-approve list; a test now fails on the SDK's warning |
+| 2 | My hook passed 39 tests and **crashed as installed**. A crashing hook does not block, so the guard was silently off | 11 tests now run the exact commands from the README and plugin manifest |
+| 3 | My injection detector scored 100% on the set I tuned it on and **76% on a holdout** | Published both; one holdout miss exposed a regex bug (`read` inside `thread`) |
+| 4 | Timing adversarial input found a **denial-of-service bug** in my own scanner | Fixed; pathological inputs run in child processes with a hard limit |
+| 5 | I ran my own audit skill on my own API and **graded it D**: advertised tenant isolation was not applied | Corrected the README and published the audit |
+| 6 | Mutation checks showed **surviving bugs** in tests I trusted | Stronger tests each time, never a looser claim |
+
+## Other projects
+
+| Repo | What it is |
+|---|---|
+| [**fleet-ops-platform**](https://github.com/aarongeorge97/fleet-ops-platform) | A multi-tenant delivery API: Postgres + PostGIS + pgvector (12 migrations), Express, WebSocket events. Synthetic data; the README states what is not implemented yet |
+| [**shop-booking-engine**](https://github.com/aarongeorge97/shop-booking-engine) | A dependency-free booking engine: timezone-correct availability, no double-booking, idempotent no-show fees, consent-aware messaging. 31 tests |
+| [**route-globe**](https://github.com/aarongeorge97/route-globe) ([live](https://aarongeorge97.github.io/route-globe/)) | An interactive 3D globe on a plain canvas: no libraries, no tokens, no network. Tested projection and routing geometry |
+| [**agent-mission-control**](https://github.com/aarongeorge97/agent-mission-control) | A Next.js 14 dashboard for a fleet of AI agents. A test fails if any figure is hardcoded outside the synthetic data module |
+| [**claude-skill-principal-audit**](https://github.com/aarongeorge97/claude-skill-principal-audit) | A Claude Code skill for four-phase audits where every finding needs a `file:line` citation, with a real example audit |
+| [**cc**](https://github.com/aarongeorge97/cc) | A Claude Code-native 20-agent pipeline with manager agents that fail low-quality work and send it back |
 
 ## Private work (details withheld)
 

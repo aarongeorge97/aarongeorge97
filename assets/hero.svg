@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Aaron George: AI product builder for food, logistics and supply chain</title>
+  <desc id="d">A banner. A route line runs from an agent node through a policy gate and a human approval to an outcome, with a pulse travelling along it.</desc>
+  <style>
+    .bg{fill:#ffffff}
+    .ink{fill:#0f2a1d}.muted{fill:#4b5f54}
+    .h{font:700 46px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;letter-spacing:-.5px}
+    .s{font:500 20px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .k{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1.6px}
+    .route{fill:none;stroke:#cfe3d6;stroke-width:3}
+    .flow{fill:none;stroke:#1f7a4d;stroke-width:3;stroke-dasharray:10 14;animation:dash 2.4s linear infinite}
+    .node{fill:#ffffff;stroke:#0f2a1d;stroke-width:2}
+    .gate{fill:#c6f36b}.coral{fill:#ff6b57}
+    .pulse{fill:#1f7a4d;animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+    .ring{fill:none;stroke:#ff6b57;stroke-width:2;animation:ring 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes dash{to{stroke-dashoffset:-48}}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    @keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(1.8);opacity:0}}
+    @media (prefers-color-scheme:dark){.bg{fill:#0d1117}.ink{fill:#e6f2ea}.muted{fill:#9fb3a8}.node{fill:#0d1117;stroke:#e6f2ea}.route{stroke:#21402f}}
+    @media (prefers-reduced-motion:reduce){.flow,.pulse,.ring{animation:none}}
+  </style>
+  <rect class="bg" width="1200" height="300" rx="18"/>
+  <text class="k muted" x="56" y="74">AARON GEORGE · CLEVELAND · GITHUB.COM/AARONGEORGE97</text>
+  <text class="h ink" x="56" y="134">Human-verified AI agents</text>
+  <text class="h ink" x="56" y="186">in live operations.</text>
+  <text class="s muted" x="56" y="230">Rules enforced in code. Behaviour measured. Claims you can rerun.</text>
+  <path class="route" d="M690 150 C760 70, 840 70, 890 150 S1020 230, 1140 150"/>
+  <path class="flow"  d="M690 150 C760 70, 840 70, 890 150 S1020 230, 1140 150"/>
+  <circle class="node" cx="690" cy="150" r="20"/><text class="k ink" x="690" y="154" text-anchor="middle">AI</text>
+  <rect class="gate" x="772" y="76" width="40" height="40" rx="8" transform="rotate(45 792 96)"/><text class="k ink" x="792" y="60" text-anchor="middle">POLICY</text>
+  <circle class="node" cx="890" cy="150" r="20"/><circle class="pulse" cx="890" cy="150" r="7"/><text class="k ink" x="890" y="196" text-anchor="middle">HUMAN OK</text>
+  <circle class="ring" cx="1140" cy="150" r="16"/><circle class="coral" cx="1140" cy="150" r="12"/><text class="k ink" x="1140" y="196" text-anchor="middle">OUTCOME</text>
+</svg>
