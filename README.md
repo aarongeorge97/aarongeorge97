@@ -40,7 +40,7 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026): an AI platform plus a cold-chai
 | Time given back | **100+ hours a week** | 18 branch staff and 5 regional and national leaders |
 | Margin from dynamic pricing | **~+7 points** (up to +10) | average across key accounts, 5 variables |
 | Fleet spend | **−30%+** | average monthly spend, 2026 vs 2025 |
-| Customer retention | **93%** | average |
+| Customer retention | **93%** | annual · 2026 average through Q3 |
 | Internal cost · AI token use | **−14% · −29%** | same volume, 2025 average → 2026 average, prorated |
 | Revenue | **+116%** | Jan–Apr 2026 |
 | Capital | **$2.5M+ raised** | plus $1.5M in non-dilutive competitive grants |
