@@ -21,13 +21,13 @@ I build AI agents that run inside real operations, where a wrong message reaches
 <!-- NOW:START -->
 | Latest releases | Latest changes |
 |---|---|
-| [cc-session-stats v0.1.0](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.0) · today | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Visuals: white background in every theme, brand palette · today |
-| [injection-guard v0.1.0](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.0) · today | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** Visuals: white background in every theme, brand palette · today |
-| [agent-eval-harness v0.1.0](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.0) · today | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Visuals: white background in every theme, brand palette · today |
-| [ops-agent-reference v0.1.0](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.0) · today | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Visuals: white background in every theme, brand palette · today |
-| [claude-code-hooks-guard v0.2.0](https://github.com/aarongeorge97/claude-code-hooks-guard/releases/tag/v0.2.0) · today | **[claude-code-hooks-guard](https://github.com/aarongeorge97/claude-code-hooks-guard)** Visuals: white background in every theme, brand palette · today |
+| [injection-guard v0.1.2](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.2) · yesterday | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** v0.1.2: changelog for the wrap.py fix · yesterday |
+| [cc-session-stats v0.1.1](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.1) · yesterday | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Dependabot: watch Actions only (this repo has no pip mani… · yesterday |
+| [injection-guard v0.1.1](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.1) · yesterday | **[agent-ops-contract](https://github.com/aarongeorge97/agent-ops-contract)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · yesterday |
+| [agent-eval-harness v0.1.1](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.1) · yesterday | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · yesterday |
+| [ops-agent-reference v0.1.1](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.1) · yesterday | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · yesterday |
 
-<sub>Updated Dec 10, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
+<sub>Updated Dec 12, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
 <!-- NOW:END -->
 
 ## The operating record
