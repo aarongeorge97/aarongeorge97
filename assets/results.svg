@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-labelledby="t d">
+  <title id="t">Results at SupplyNow</title>
+  <desc id="d">Stockout leakage fell from 6 to 2 percent where agents were adopted. 88 percent of agent-drafted carts approved. 93 percent average customer retention. Fleet spend down 30 percent or more. AI tokens down 29 percent at the same volume.</desc>
+  <style>.c{fill:#faf8f4}.b{font:400 46px Georgia,"Times New Roman",serif;fill:#1b1b1b}.m{font:400 30px Georgia,"Times New Roman",serif;fill:#1b1b1b}.l{font:600 16px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#1b1b1b}.s{font:400 14px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#4a4a4a}
+    
+    
+    @media (prefers-reduced-motion:reduce){.arc,}</style>
+  <rect width="1200" height="290" fill="#fff" rx="18"/>
+  <rect class="c" x="10" y="15" width="400" height="260" rx="14"/>
+  <text class="l" x="34" y="50">Stockout leakage</text><text class="b" x="34" y="102">6% to 2%</text>
+  <path d="M34 136C150 136 190 208 386 208V222H34Z" fill="#f0e6d4"/><path d="M34 136C150 136 190 208 386 208" fill="none" stroke="#8a6d3b" stroke-width="3"/><circle cx="34" cy="136" r="5" fill="#1b1b1b"/><circle cx="386" cy="208" r="6" fill="#b4493a"/>
+  <text class="s" x="34" y="252">where the agents were adopted</text>
+  <rect class="c" x="426" y="15" width="360" height="260" rx="14"/><circle cx="516" cy="128" r="52" fill="none" stroke="#e6dccb" stroke-width="12"/><circle cx="516" cy="128" r="52" fill="none" stroke="#8a6d3b" stroke-width="12" stroke-linecap="round" stroke-dasharray="287.5 326.7" transform="rotate(-90 516 128)"/><text class="m" x="516" y="138" text-anchor="middle">88%</text><circle cx="696" cy="128" r="52" fill="none" stroke="#e6dccb" stroke-width="12"/><circle cx="696" cy="128" r="52" fill="none" stroke="#8a6d3b" stroke-width="12" stroke-linecap="round" stroke-dasharray="303.9 326.7" transform="rotate(-90 696 128)"/><text class="m" x="696" y="138" text-anchor="middle">93%</text>
+  <g text-anchor="middle"><text class="l" x="516" y="220">Agent carts approved</text><text class="s" x="516" y="244">when a person reviewed</text><text class="l" x="696" y="220">Customer retention</text><text class="s" x="696" y="244">average</text></g>
+  <rect class="c" x="802" y="15" width="388" height="260" rx="14"/>
+  <text class="l" x="826" y="50">Fleet spend: down 30%+</text><rect x="826" y="62" width="340" height="18" rx="4" fill="#e6dccb"/><rect x="826" y="86" width="238" height="18" rx="4" fill="#8a6d3b"/>
+  <text class="l" x="826" y="154">AI tokens: down 29%, same volume</text><rect x="826" y="166" width="340" height="18" rx="4" fill="#e6dccb"/><rect x="826" y="190" width="241" height="18" rx="4" fill="#b4493a"/>
+  <text class="s" x="826" y="244">Top bar 2025 average, lower bar 2026 average</text>
+</svg>

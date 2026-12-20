@@ -1,32 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
-  <title id="t">Aaron George: AI product builder for food, logistics and supply chain</title>
-  <desc id="d">A banner. A route line runs from an agent node through a policy gate and a human approval to an outcome, with a pulse travelling along it.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+  <title id="t">I ran the trucks. Then I built the agents.</title>
+  <desc id="d">A delivery truck travels a route that passes through an AI draft, a policy check and a human approval before it reaches the store.</desc>
   <style>
-    .bg{fill:#ffffff}
-    .ink{fill:#1b1b1b}.muted{fill:#6b6b6b}
-    .h{font:700 46px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;letter-spacing:-.5px}
-    .s{font:500 20px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
-    .k{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1.6px}
-    .route{fill:none;stroke:#e6dccb;stroke-width:3}
-    .flow{fill:none;stroke:#8a6d3b;stroke-width:3;stroke-dasharray:10 14;animation:dash 2.4s linear infinite}
-    .node{fill:#ffffff;stroke:#1b1b1b;stroke-width:2}
-    .gate{fill:#d9c29a}.coral{fill:#b4493a}
-    .pulse{fill:#8a6d3b;animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
-    .ring{fill:none;stroke:#b4493a;stroke-width:2;animation:ring 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
-    @keyframes dash{to{stroke-dashoffset:-48}}
-    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-    @keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(1.8);opacity:0}}
-    @media (prefers-reduced-motion:reduce){.flow,.pulse,.ring{animation:none}}
+    .h{font:400 66px Georgia,"Times New Roman",serif;letter-spacing:-1.2px;fill:#1b1b1b}.s{font:400 21px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#4a4a4a}.k{font:600 15px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#1b1b1b}
+    .road{fill:none;stroke:#e6dccb;stroke-width:10;stroke-linecap:round}.dash{fill:none;stroke:#8a6d3b;stroke-width:2.5;stroke-dasharray:10 14;animation:d 1.8s linear infinite}
+    .n{fill:#fff;stroke:#1b1b1b;stroke-width:2.5}.ring{fill:none;stroke:#2f6b4f;stroke-width:2.5;transform-box:fill-box;transform-origin:center;animation:r 2.6s ease-out infinite}
+    .still{display:none}
+    @keyframes d{to{stroke-dashoffset:-48}}@keyframes r{from{transform:scale(.8);opacity:.9}to{transform:scale(1.7);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.dash,.ring{animation:none}.move{display:none}.still{display:inline}}
   </style>
-  <rect class="bg" width="1200" height="300" rx="18"/>
-  <text class="k muted" x="56" y="74">AARON GEORGE · CLEVELAND · GITHUB.COM/AARONGEORGE97</text>
-  <text class="h ink" x="56" y="134">Human-verified AI agents</text>
-  <text class="h ink" x="56" y="186">in live operations.</text>
-  <text class="s muted" x="56" y="230">Rules enforced in code. Behaviour measured. Claims you can rerun.</text>
-  <path class="route" d="M690 150 C760 70, 840 70, 890 150 S1020 230, 1140 150"/>
-  <path class="flow"  d="M690 150 C760 70, 840 70, 890 150 S1020 230, 1140 150"/>
-  <circle class="node" cx="690" cy="150" r="20"/><text class="k ink" x="690" y="154" text-anchor="middle">AI</text>
-  <rect class="gate" x="772" y="76" width="40" height="40" rx="8" transform="rotate(45 792 96)"/><text class="k ink" x="792" y="60" text-anchor="middle">POLICY</text>
-  <circle class="node" cx="890" cy="150" r="20"/><circle class="pulse" cx="890" cy="150" r="7"/><text class="k ink" x="890" y="196" text-anchor="middle">HUMAN OK</text>
-  <circle class="ring" cx="1140" cy="150" r="16"/><circle class="coral" cx="1140" cy="150" r="12"/><text class="k ink" x="1140" y="196" text-anchor="middle">OUTCOME</text>
+  <defs><g id="truck"><rect x="-30" y="-34" width="40" height="26" rx="3" fill="#1b1b1b"/><path d="M12 -26h12l9 10v8H12z" fill="#b4493a"/><circle cx="-18" cy="-6" r="6" fill="#fff" stroke="#1b1b1b" stroke-width="3"/><circle cx="21" cy="-6" r="6" fill="#fff" stroke="#1b1b1b" stroke-width="3"/></g></defs>
+  <rect width="1200" height="380" rx="18" fill="#fff"/>
+  <text class="h" x="48" y="92">I ran the trucks.</text><text class="h" x="48" y="166">Then I built the agents.</text>
+  <text class="s" x="50" y="212">Aaron George, founder of SupplyNow. Human-verified AI for food, logistics and supply chain.</text>
+  <path id="p" class="road" d="M60 300 H1140"/><path class="dash" d="M60 300 H1140"/>
+  <g text-anchor="middle">
+    <circle class="n" cx="250" cy="300" r="15"/><text class="k" x="250" y="348">Agent drafts</text>
+    <rect class="n" x="499" y="286" width="28" height="28" rx="5" transform="rotate(45 513 300)"/><text class="k" x="513" y="348">Rules check it</text>
+    <circle class="ring" cx="776" cy="300" r="18"/><circle cx="776" cy="300" r="16" fill="#2f6b4f"/><path d="M768 300l6 6 10-12" fill="none" stroke="#fff" stroke-width="3"/><text class="k" x="776" y="348">A person approves</text>
+    <rect x="1026" y="284" width="32" height="32" rx="6" fill="#b4493a"/><text class="k" x="1042" y="348">It ships</text>
+  </g>
+  <g class="move"><use href="#truck"><animateMotion dur="9s" repeatCount="indefinite" path="M70 292 H1125" keyPoints="0;.17;.17;.41;.41;.66;.66;1" keyTimes="0;.14;.2;.38;.44;.62;.72;1" calcMode="linear"/></use></g>
+  <use class="still" href="#truck" x="640" y="292"/>
 </svg>

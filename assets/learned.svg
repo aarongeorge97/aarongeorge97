@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-labelledby="t d">
+  <title id="t">Two things I learned running my own agents</title>
+  <desc id="d">Left: trimming 750 installed skills to 3 cut each turn from about 100,000 tokens to 13,700. Right: a compatible API passed the first message and the tool call, then failed on the follow-up.</desc>
+  <style>.c{fill:#faf8f4}.h{font:400 25px Georgia,"Times New Roman",serif;fill:#1b1b1b}.s{font:400 15px -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;fill:#4a4a4a}@media (prefers-reduced-motion:reduce){}</style>
+  <rect width="1200" height="250" rx="18" fill="#fff"/><rect class="c" x="10" y="10" width="582" height="230" rx="14"/><rect class="c" x="608" y="10" width="582" height="230" rx="14"/>
+  <text class="h" x="36" y="54">750 manuals before every reply</text>
+  <text class="s" x="36" y="92">Before: ~100,000 tokens a turn</text><rect x="36" y="102" width="530" height="28" rx="6" fill="#e6dccb"/>
+  <text class="s" x="36" y="164">After trimming to 3 skills: ~13,700</text><rect x="36" y="174" width="73" height="28" rx="6" fill="#b4493a"/>
+  <text class="h" x="634" y="54">&#8220;Compatible&#8221;, until the second request</text>
+  <path d="M710 126H1088" stroke="#e6dccb" stroke-width="4"/><g fill="#ebf3ee" stroke="#2f6b4f" stroke-width="2.5"><circle cx="710" cy="126" r="27"/><circle cx="899" cy="126" r="27"/></g><circle cx="1088" cy="126" r="27" fill="#b4493a"/>
+  <path d="M698 126l8 9 16-18M887 126l8 9 16-18" fill="none" stroke="#2f6b4f" stroke-width="3.5"/><path d="M1079 117l18 18M1097 117l-18 18" stroke="#fff" stroke-width="3.5"/>
+  <g class="s" text-anchor="middle"><text x="710" y="184">First message</text><text x="899" y="184">Tool call</text><text x="1088" y="184">Follow-up: error 400</text></g>
+</svg>
