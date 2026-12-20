@@ -1,12 +1,31 @@
 <p align="center"><a href="https://aarongeorge97.github.io"><img src="assets/hero.svg" alt="I ran the trucks. Then I built the agents. A truck drives a route: agent drafts, rules check it, a person approves, it ships." width="100%"></a></p>
 
-<h3 align="center"><a href="https://aarongeorge97.github.io/#demo">Take a shift as the human in the loop</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my injection scanner</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/route-globe/">Spin the globe</a></h3>
+<h3 align="center"><a href="https://aarongeorge97.github.io/#demo">Take a shift as the human in the loop</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/lab/">Run the branch</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my injection scanner</a></h3>
 
 I founded **SupplyNow** (Oct 2021 – Sep 2026), a refrigerated delivery network for food distribution and the AI platform that helped run it, from a 2-store pilot to 9 markets in 4 states. Agents drafted; a person approved before money or product moved.
 
 That is the edge I build from: **I know what a wrong order costs, because I ran the network that had to deliver it.** So my agents keep their rules in code, get measured, and come with a record of what broke.
 
 <sub>Forbes 30 Under 30 Cleveland · Techstars · $2.5M+ raised, plus $1.5M in non-dilutive competitive grants</sub>
+
+### Start here
+
+| You have | Go to | You'll see |
+|---|---|---|
+| 1 minute | [Take a shift as the human in the loop](https://aarongeorge97.github.io/#demo) | Six agent drafts; four are wrong in ways that look fine |
+| 5 minutes | [Check the strange ones](https://aarongeorge97.github.io/writing/check-the-strange-ones.html) | How little human review an agent can get away with |
+| 15 minutes | [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab) | A rerunnable experiment, its limits, and a learner that lost |
+| An afternoon | [The agent-safety stack](#the-agent-safety-stack) | Six small repos: rules, guards, evals, defence, observation |
+
+## New: when should an agent order alone?
+
+<p align="center"><a href="https://aarongeorge97.github.io/lab/"><img src="assets/lab.svg" alt="The tuned rule is cheapest on all three branches. Having a person read 4 percent of orders cost the same as reading all of them." width="100%"></a></p>
+
+[**replenishment-lab**](https://github.com/aarongeorge97/replenishment-lab) races a simple reorder rule against Q-learning on a steady branch, one where staff keep changing, and one with an unreliable supplier. Then it adds an agent that makes mistakes and asks how much a person needs to read. Synthetic data; every number can be rerun.
+
+- **The simple rule won all three races**, even against the learner's best of 12 training runs.
+- **Reading 4% of orders cost the same as reading all of them**, when the mistake is an extra zero.
+- **The light check misses small mistakes, and they barely cost anything.** It catches 18% of 1.5× slips and 95% of 10× slips.
 
 ## What the agents changed
 
@@ -44,6 +63,13 @@ That is the edge I build from: **I know what a wrong order costs, because I ran 
 | Sep 2026 | **My test sent a real message.** The safety gate I was counting on had not been switched on | Nothing that can send runs in a test without a dry-run switch |
 
 **Earlier write-ups:** [My scanner had invisible characters in its own source](https://aarongeorge97.github.io/writing/trojan-source-in-my-own-scanner.html) · [Before you trust an eval, make it fail](https://aarongeorge97.github.io/writing/graders-that-must-fail.html) · [100% on the set I tuned, 76% on the one I didn't](https://aarongeorge97.github.io/writing/the-number-to-believe.html) · [The layer that never ran](https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html)
+
+## What I believe about agents
+
+- **Confidence is a ledger, not a number a model gives itself.** Who confirmed it, what it cost when it was wrong, and whether it still holds.
+- **Memory should age at the speed of staff turnover.** Learning from confirmed outcomes is table stakes; the harder problem is when the people who confirmed them leave.
+- **The margin is in the rules that live in one person's head.** Write those down before you automate around them.
+- **Tune the boring thing first, then make the clever thing race it.**
 
 ## The agent-safety stack
 
