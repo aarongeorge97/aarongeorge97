@@ -134,11 +134,11 @@ This ran in production at SupplyNow. The code and data are confidential, so ther
 <!-- NOW:START -->
 | Latest releases | Latest changes |
 |---|---|
-| [injection-guard v0.1.2](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.2) · 11 days ago | **[replenishment-lab](https://github.com/aarongeorge97/replenishment-lab)** Chart: give the legend room · 2 days ago |
-| [cc-session-stats v0.1.1](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.1) · 11 days ago | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · 4 days ago |
-| [injection-guard v0.1.1](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.1) · 11 days ago | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** v0.1.2: changelog for the wrap.py fix · 11 days ago |
-| [agent-eval-harness v0.1.1](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.1) · 11 days ago | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Dependabot: watch Actions only (this repo has no pip mani… · 11 days ago |
-| [ops-agent-reference v0.1.1](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.1) · 11 days ago | **[agent-ops-contract](https://github.com/aarongeorge97/agent-ops-contract)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · 11 days ago |
+| [injection-guard v0.1.2](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.2) · 12 days ago | **[replenishment-lab](https://github.com/aarongeorge97/replenishment-lab)** Chart: give the legend room · 3 days ago |
+| [cc-session-stats v0.1.1](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.1) · 12 days ago | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · 5 days ago |
+| [injection-guard v0.1.1](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.1) · 12 days ago | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** v0.1.2: changelog for the wrap.py fix · 12 days ago |
+| [agent-eval-harness v0.1.1](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.1) · 12 days ago | **[ops-agent-reference](https://github.com/aarongeorge97/ops-agent-reference)** Dependabot: watch Actions only (this repo has no pip mani… · 12 days ago |
+| [ops-agent-reference v0.1.1](https://github.com/aarongeorge97/ops-agent-reference/releases/tag/v0.1.1) · 12 days ago | **[agent-ops-contract](https://github.com/aarongeorge97/agent-ops-contract)** Supply-chain hardening: pinned actions, Scorecard, CodeQL… · 12 days ago |
 
-<sub>Updated Dec 22, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
+<sub>Updated Dec 23, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
 <!-- NOW:END -->
