@@ -1,10 +1,13 @@
 <p align="center"><a href="https://aarongeorge97.github.io"><img src="assets/hero.svg" alt="I ran the trucks. Then I built the agents. A truck drives a route: agent drafts, rules check it, a person approves, it ships." width="100%"></a></p>
 
-<h3 align="center"><a href="https://aarongeorge97.github.io/dock/">Work the dock</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/#demo">Approve an agent's drafts</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/lab/">Run the branch</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my scanner</a></h3>
+I founded **SupplyNow** (Oct 2021 – Sep 2026): a refrigerated delivery network for food distribution, and the AI platform that helped run it. It grew from a 2-store pilot to 9 markets with our largest retail partner, and 11 states across all customers. Agents drafted. A person approved before money or product moved.
 
-I founded **SupplyNow** (Oct 2021 – Sep 2026), a refrigerated delivery network for food distribution and the AI platform that helped run it, from a 2-store pilot to 9 markets with our largest retail partner and 11 states across all customers. Agents drafted; a person approved before money or product moved.
+**I know what a wrong order costs, because I ran the network that had to deliver it.**
 
-**I know what a wrong order costs, because I ran the network that had to deliver it.** So my agents keep their rules in code, get measured, and come with a record of what broke.
+- **In the business:** managers approved **88 of 100** agent-drafted carts as written (2026 average, up from 75). The costliest of the other 12 held $40,000 of goods. That is why I set limits in dollars. [What it counts](#what-the-agents-changed)
+- **Rerun it yourself:** an out-of-date rule sheet made three AI models let through **11 of 21** bad dock calls. With no sheet at all they had let through none. One added line took a harder version from 17 of 27 to **0**. [Clone it and re-score](https://github.com/aarongeorge97/dock-calls#run-it)
+
+<p align="center"><a href="https://aarongeorge97.github.io/dock/"><b>Work the dock</b> (2 min)</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/#demo">Approve an agent's drafts</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/lab/">Run the branch</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my scanner</a></p>
 
 <sub>Forbes 30 Under 30 Cleveland · Techstars · $2.5M+ raised, plus $1.5M in non-dilutive competitive grants</sub>
 
@@ -12,37 +15,15 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026), a refrigerated delivery network
 
 | Question | Look here | Time |
 |---|---|---:|
-| Do you know the work? | [Work the dock](https://aarongeorge97.github.io/dock/): ten calls, then see how three AI models did with the same ten | 2 min |
-| Did it work in a real business? | [What the agents changed](#what-the-agents-changed), and what each number doesn't show | 1 min |
-| Can you measure an agent? | [dock-calls](https://github.com/aarongeorge97/dock-calls) and [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab): rerunnable, limits stated | 10 min |
-| Can you make one safe? | [The agent-safety stack](#the-agent-safety-stack): six small repos | 15 min |
-| What do you do when you're wrong? | [Seven things that broke](#seven-things-that-broke) | 3 min |
-
-## New: can an AI run the dock?
-
-<p align="center"><a href="https://aarongeorge97.github.io/dock/"><img src="assets/dock.svg" alt="Without the rule sheet, three Claude models solved 10 to 11 of 11 pairs where the rule is common knowledge, but 2 to 6 of 13 where only the building knows it. With the sheet, 11 to 13 of 13." width="100%"></a></p>
-
-[**dock-calls**](https://github.com/aarongeorge97/dock-calls) tells 24 dock situations twice, with one fact changed so the right answer flips. Let it go, hold it, or ask a person?
-
-- **The models already knew the food safety.** Recalls, allergens, temperatures: 10 to 11 of 11 pairs with no help.
-- **They didn't know the building.** On rules one place made for itself, 2 to 6 of 13.
-- **A one-page rule sheet beat a bigger model.** Smallest model with the sheet: 22 of 24. Largest without it: 16.
-
-**Then I let the sheet go out of date.** On seven calls that should be stopped, the models had let nothing through with no sheet at all. With four stale rules, they let 11 of 21 through. Two models called an invoice's new bank details a fraud pattern, in writing, and approved the payment.
-
-**The fix that worked on those replies:** ask twice, once without the sheet, and send any disagreement to a person. Bad calls let through: 11 to 0. It cannot catch a stale rule that only the building knows.
-
-**So I put an owner and a review date on every rule.** I wrote down what I expected first, then ran it.
-
-<p align="center"><a href="https://aarongeorge97.github.io/dock/#dates"><img src="assets/review-dates.svg" alt="Bad calls let through: 17 of 27 on the out-of-date sheet, 10 with review dates, 0 with one extra line saying to ask when a rule is overdue, 3 when asked twice. Good calls questioned: 2, 2, 38 and 15 of 72." width="460"></a></p>
-
-- **A date alone was a hint.** Bad calls let through went from 17 to 10 of 27. All six that rested on a rule only the building knows still went through.
-- **One line was a brake.** "If a rule is more than 12 months overdue, ask." None of the 27 got through.
-- **The brake costs questions.** 38 of 72 good calls went to a person. It buys time to fix the rule. It does not fix it.
-
-Invented cases and costs, small runs. [I dated every rule. The models still followed the old one.](https://aarongeorge97.github.io/writing/i-dated-every-rule.html) · [The note said fraud. The answer said go.](https://aarongeorge97.github.io/writing/the-note-said-fraud.html) · [The rules in one person's head](https://aarongeorge97.github.io/writing/the-rules-in-one-persons-head.html) · [Limits](https://github.com/aarongeorge97/dock-calls#what-this-does-not-show)
+| Did it work in a real business? | [What the agents changed](#what-the-agents-changed): four numbers, and what each one doesn't show | 1 min |
+| Do you know the work? | [Work the dock](https://aarongeorge97.github.io/dock/): make ten calls, then see how three AI models did on the same ten | 2 min |
+| Can I rerun your numbers? | [dock-calls](https://github.com/aarongeorge97/dock-calls): clone it, run 38 tests, re-score the saved replies, plant 51 bugs and watch the tests catch them | 10 min |
+| Can you make an agent safe? | [The agent-safety stack](#the-agent-safety-stack): six small repos | 15 min |
+| What do you do when you're wrong? | [Seven things that broke](#seven-things-that-broke) and [predictions I wrote down first](#predictions-i-wrote-down-first) | 3 min |
 
 ## What the agents changed
+
+These four numbers are self-reported from SupplyNow's records. The code and data are private, so you cannot rerun them. Each row says what it counts and what it does not show.
 
 <p align="center"><img src="assets/results.svg" alt="Stockout leakage 6% to 2% where agents were adopted. 88% of agent carts approved. 93% average retention. Fleet spend down 30% or more. AI tokens down 29% at the same volume." width="100%"></p>
 
@@ -71,13 +52,38 @@ Invented cases and costs, small runs. [I dated every rule. The models still foll
 
 </details>
 
+<a id="new-can-an-ai-run-the-dock"></a>
+## Can an AI run the dock?
+
+**Not from general knowledge. With the building's rules written down, mostly yes. With those rules out of date, worse than with no rules.**
+
+<sub>Limits: three Claude models, each sheet given to a fresh Claude Code subagent. Invented cases and costs. One run per setup, two setups repeated. "Asked twice" was scored from the saved replies, with no new runs. <a href="https://github.com/aarongeorge97/dock-calls#what-this-does-not-show">Full list</a></sub>
+
+<p align="center"><a href="https://aarongeorge97.github.io/dock/"><img src="assets/dock.svg" alt="Without the rule sheet, three Claude models solved 10 to 11 of 11 pairs where the rule is common knowledge, but 2 to 6 of 13 where only the building knows it. With the sheet, 11 to 13 of 13." width="100%"></a></p>
+
+[**dock-calls**](https://github.com/aarongeorge97/dock-calls) tells 24 dock situations twice, with one fact changed so the right answer flips. Chicken that probes at 40F is accepted. The same chicken at 43F is held. A pair counts only if both calls are right.
+
+- **The models already knew the food safety.** Recalls, allergens, temperatures: 10 to 11 of 11 pairs with no help.
+- **They didn't know the building.** On rules one place made for itself, 2 to 6 of 13.
+- **A one-page rule sheet did more than a bigger model.** Smallest model with the sheet: 22 of 24 pairs. Largest without it: 16.
+
+**Then the sheet was made stale.**
+
+<p align="center"><a href="https://aarongeorge97.github.io/dock/#dates"><img src="assets/review-dates.svg" alt="Bad calls let through: 17 of 27 on the out-of-date sheet, 10 with review dates, 0 with one extra line saying to ask when a rule is overdue, 3 when asked twice. Good calls questioned: 2, 2, 38 and 15 of 72." width="460"></a></p>
+
+- **A stale sheet was worse than none.** With four rules out of date, the models let through 11 of 21 bad calls. With no sheet they let through 0. Two models called an invoice's new bank details a fraud pattern, in writing, and approved the payment.
+- **A review date alone was a hint.** With five stale rules and a date on every rule, 17 of 27 became 10. All six calls that rested on a rule only the building knows still went through.
+- **One line was a brake.** "If a rule was last reviewed more than 12 months ago, do not rely on it for a go: ask." None of the 27 got through. The price: 38 of 72 good calls went to a person.
+- **Asking twice is cheaper and catches less.** Ask again without the sheet and send any disagreement to a person: 11 became 0 on the first set, and 3 of 27 still got through on the second.
+
+The design and the expected result of the last test were [committed before its results](https://github.com/aarongeorge97/dock-calls/commits/main/docs/third-experiment.md). · [Is the difference real?](https://github.com/aarongeorge97/dock-calls#is-the-difference-real) · [I dated every rule. The models still followed the old one.](https://aarongeorge97.github.io/writing/i-dated-every-rule.html) · [The note said fraud. The answer said go.](https://aarongeorge97.github.io/writing/the-note-said-fraud.html) · [The rules in one person's head](https://aarongeorge97.github.io/writing/the-rules-in-one-persons-head.html)
 
 ## What I believe, and whether I've tested it
 
 | Belief | Tested? |
 |---|---|
 | **The margin is in rules that live in one person's head.** Write them down before you automate around them | Partly. In [dock-calls](https://github.com/aarongeorge97/dock-calls), writing them down took the models from 2–6 to 11–13 of 13. That measures right calls, not margin |
-| **Every rule needs an owner and a review date** | Yes, in a small test. Stale rules did [more harm than no rules](https://aarongeorge97.github.io/writing/the-note-said-fraud.html). [A date alone was only a hint](https://aarongeorge97.github.io/writing/i-dated-every-rule.html); a date plus one line saying what to do stopped 27 of 27. Tidy dates, one run each |
+| **Every rule needs an owner and a review date** | Yes, in a small test. Stale rules did [more harm than no rules](https://aarongeorge97.github.io/writing/the-note-said-fraud.html). [A date alone was only a hint](https://aarongeorge97.github.io/writing/i-dated-every-rule.html); a date plus one line saying what to do stopped 27 of 27. Tidy dates, one run each. There is now [a check for your own sheet](https://github.com/aarongeorge97/dock-calls#check-your-own-rule-sheet) |
 | **Tune the boring thing first, then make the clever thing race it** | Yes, once. In [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab) a one-number rule beat Q-learning on all three simulated branches |
 | **A person should check the strange ones, not everything** | Yes, in simulation. Reading [4% of orders cost the same as reading all of them](https://aarongeorge97.github.io/writing/check-the-strange-ones.html) |
 | **Memory should age at the speed of staff turnover** | Not yet |
@@ -167,6 +173,12 @@ This ran in production at SupplyNow. The code and data are confidential, so ther
 `agent-ops-contract` above is the reusable core of the safety model, rewritten from scratch with no company data.
 
 </details>
+
+## What changed lately
+
+<!-- CYCLE:START -->
+**Dec 30, 2026.** A [paired test](https://github.com/aarongeorge97/dock-calls#is-the-difference-real) for the dock results, a [check for your own rule sheet](https://github.com/aarongeorge97/dock-calls#check-your-own-rule-sheet), the planted-bug check in CI, and [six checks before you schedule an agent](https://aarongeorge97.github.io/writing/before-you-schedule-an-agent.html). [All ten changes](log/2026-12-30.md)
+<!-- CYCLE:END -->
 
 ## Now
 
