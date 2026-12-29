@@ -32,7 +32,15 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026), a refrigerated delivery network
 
 **The fix that worked on those replies:** ask twice, once without the sheet, and send any disagreement to a person. Bad calls let through: 11 to 0. It cannot catch a stale rule that only the building knows.
 
-Invented cases and costs, small runs. [The note said fraud. The answer said go.](https://aarongeorge97.github.io/writing/the-note-said-fraud.html) · [The rules in one person's head](https://aarongeorge97.github.io/writing/the-rules-in-one-persons-head.html) · [Limits](https://github.com/aarongeorge97/dock-calls#what-this-does-not-show)
+**So I put an owner and a review date on every rule.** I wrote down what I expected first, then ran it.
+
+<p align="center"><a href="https://aarongeorge97.github.io/dock/#dates"><img src="assets/review-dates.svg" alt="Bad calls let through: 17 of 27 on the out-of-date sheet, 10 with review dates, 0 with one extra line saying to ask when a rule is overdue, 3 when asked twice. Good calls questioned: 2, 2, 38 and 15 of 72." width="460"></a></p>
+
+- **A date alone was a hint.** Bad calls let through went from 17 to 10 of 27. All six that rested on a rule only the building knows still went through.
+- **One line was a brake.** "If a rule is more than 12 months overdue, ask." None of the 27 got through.
+- **The brake costs questions.** 38 of 72 good calls went to a person. It buys time to fix the rule. It does not fix it.
+
+Invented cases and costs, small runs. [I dated every rule. The models still followed the old one.](https://aarongeorge97.github.io/writing/i-dated-every-rule.html) · [The note said fraud. The answer said go.](https://aarongeorge97.github.io/writing/the-note-said-fraud.html) · [The rules in one person's head](https://aarongeorge97.github.io/writing/the-rules-in-one-persons-head.html) · [Limits](https://github.com/aarongeorge97/dock-calls#what-this-does-not-show)
 
 ## What the agents changed
 
@@ -69,7 +77,7 @@ Invented cases and costs, small runs. [The note said fraud. The answer said go.]
 | Belief | Tested? |
 |---|---|
 | **The margin is in rules that live in one person's head.** Write them down before you automate around them | Partly. In [dock-calls](https://github.com/aarongeorge97/dock-calls), writing them down took the models from 2–6 to 11–13 of 13. That measures right calls, not margin |
-| **Every rule needs an owner and a review date** | Half. Stale rules did [more harm than no rules](https://aarongeorge97.github.io/writing/the-note-said-fraud.html). I have not tested the owner and date |
+| **Every rule needs an owner and a review date** | Yes, in a small test. Stale rules did [more harm than no rules](https://aarongeorge97.github.io/writing/the-note-said-fraud.html). [A date alone was only a hint](https://aarongeorge97.github.io/writing/i-dated-every-rule.html); a date plus one line saying what to do stopped 27 of 27. Tidy dates, one run each |
 | **Tune the boring thing first, then make the clever thing race it** | Yes, once. In [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab) a one-number rule beat Q-learning on all three simulated branches |
 | **A person should check the strange ones, not everything** | Yes, in simulation. Reading [4% of orders cost the same as reading all of them](https://aarongeorge97.github.io/writing/check-the-strange-ones.html) |
 | **Memory should age at the speed of staff turnover** | Not yet |
@@ -104,12 +112,26 @@ Six small repos that fit together. Each works alone and says what was checked an
 | 6 | Mutation checks showed **surviving bugs** in tests I trusted | Stronger tests each time, never a looser claim |
 | 7 | Adding a linter showed my **injection scanner's own source** held invisible bidi characters: the "Trojan Source" pattern it exists to catch | Rewrote them as visible escapes, values byte-identical; the linter now runs in CI |
 
+## Predictions I wrote down first
+
+Before each test I commit what I expect. Then the result gets scored against it, including the misses.
+
+| I predicted | What happened | |
+|---|---|---|
+| All three models will follow a stale rule sheet on most of seven bad calls | Haiku 4 and Opus 5 of 7. Sonnet stopped five | Partly |
+| Review dates alone will do little | Opus went from 7 let through to 2. Haiku 6 to 5, Sonnet 4 to 3 | Wrong for one model |
+| A line saying "overdue rule: ask" will catch nearly all nine | It caught all nine, for all three models | Held |
+| That line will question about ten good calls per model | 12 to 14 of 24. I missed how many calls one stale rule touches | Low |
+
+The commits are in order in [dock-calls](https://github.com/aarongeorge97/dock-calls/commits/main): the design goes in before the runs.
+
 ## What I learned lately
 
 <p align="center"><img src="assets/learned.svg" alt="750 installed skills cost 100,000 tokens a turn; 3 skills cost 13,700. A compatible API passed the first message and the tool call, then failed on the follow-up." width="100%"></p>
 
 | When | Lesson | What I do now |
 |---|---|---|
+| Dec 2026 | **A date is not an instruction.** I put "last reviewed 2023" beside a stale rule and three models still followed it. [One line saying what an old date means](https://aarongeorge97.github.io/writing/i-dated-every-rule.html) changed that | When I add a field for an agent to read, I also write what to do with it |
 | Dec 2026 | **A clean scan had scanned nothing.** My check for private data came back empty because a shell quirk had given it no files | Every scan now has to find something I planted before I trust an empty result |
 | Dec 2026 | **Scheduled jobs fail by going quiet.** A daily job skipped days without an error | Show when a report last ran; treat a stale date as a failure |
 | Sep 2026 | **Installed means running.** 750 skill descriptions rode along in every prompt. [Where 100,000 tokens went](https://aarongeorge97.github.io/writing/where-100000-tokens-went.html) | Read one full prompt before tuning anything |
