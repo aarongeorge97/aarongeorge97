@@ -1,45 +1,57 @@
 <p align="center"><a href="https://aarongeorge97.github.io"><img src="assets/hero.svg" alt="I ran the trucks. Then I built the agents. A truck drives a route: agent drafts, rules check it, a person approves, it ships." width="100%"></a></p>
 
-<h3 align="center"><a href="https://aarongeorge97.github.io/#demo">Take a shift as the human in the loop</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/lab/">Run the branch</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my injection scanner</a></h3>
+<h3 align="center"><a href="https://aarongeorge97.github.io/dock/">Work the dock</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/#demo">Approve an agent's drafts</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/lab/">Run the branch</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my scanner</a></h3>
 
-I founded **SupplyNow** (Oct 2021 – Sep 2026), a refrigerated delivery network for food distribution and the AI platform that helped run it, from a 2-store pilot to 9 markets in 4 states. Agents drafted; a person approved before money or product moved.
+I founded **SupplyNow** (Oct 2021 – Sep 2026), a refrigerated delivery network for food distribution and the AI platform that helped run it, from a 2-store pilot to 9 markets with our largest retail partner and 11 states across all customers. Agents drafted; a person approved before money or product moved.
 
-That is the edge I build from: **I know what a wrong order costs, because I ran the network that had to deliver it.** So my agents keep their rules in code, get measured, and come with a record of what broke.
+**I know what a wrong order costs, because I ran the network that had to deliver it.** So my agents keep their rules in code, get measured, and come with a record of what broke.
 
 <sub>Forbes 30 Under 30 Cleveland · Techstars · $2.5M+ raised, plus $1.5M in non-dilutive competitive grants</sub>
 
-### Start here
+### What do you want to check?
 
-| You have | Go to | You'll see |
-|---|---|---|
-| 1 minute | [Take a shift as the human in the loop](https://aarongeorge97.github.io/#demo) | Six agent drafts; four are wrong in ways that look fine |
-| 5 minutes | [Check the strange ones](https://aarongeorge97.github.io/writing/check-the-strange-ones.html) | How little human review an agent can get away with |
-| 15 minutes | [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab) | A rerunnable experiment, its limits, and a learner that lost |
-| An afternoon | [The agent-safety stack](#the-agent-safety-stack) | Six small repos: rules, guards, evals, defence, observation |
+| Question | Look here | Time |
+|---|---|---:|
+| Do you know the work? | [Work the dock](https://aarongeorge97.github.io/dock/): ten calls, then see how three AI models did with the same ten | 2 min |
+| Did it work in a real business? | [What the agents changed](#what-the-agents-changed), and what each number doesn't show | 1 min |
+| Can you measure an agent? | [dock-calls](https://github.com/aarongeorge97/dock-calls) and [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab): rerunnable, limits stated | 10 min |
+| Can you make one safe? | [The agent-safety stack](#the-agent-safety-stack): six small repos | 15 min |
+| What do you do when you're wrong? | [Seven things that broke](#seven-things-that-broke) | 3 min |
 
-## New: when should an agent order alone?
+## New: can an AI run the dock?
 
-<p align="center"><a href="https://aarongeorge97.github.io/lab/"><img src="assets/lab.svg" alt="The tuned rule is cheapest on all three branches. Having a person read 4 percent of orders cost the same as reading all of them." width="100%"></a></p>
+<p align="center"><a href="https://aarongeorge97.github.io/dock/"><img src="assets/dock.svg" alt="Without the rule sheet, three Claude models solved 10 to 11 of 11 pairs where the rule is common knowledge, but 2 to 6 of 13 where only the building knows it. With the sheet, 11 to 13 of 13." width="100%"></a></p>
 
-[**replenishment-lab**](https://github.com/aarongeorge97/replenishment-lab) races a simple reorder rule against Q-learning on a steady branch, one where staff keep changing, and one with an unreliable supplier. Then it adds an agent that makes mistakes and asks how much a person needs to read. Synthetic data; every number can be rerun.
+[**dock-calls**](https://github.com/aarongeorge97/dock-calls) tells 24 dock situations twice, with one fact changed so the right answer flips. Let it go, hold it, or ask a person?
 
-- **The simple rule won all three races**, even against the learner's best of 12 training runs.
-- **Reading 4% of orders cost the same as reading all of them**, when the mistake is an extra zero.
-- **The light check misses small mistakes, and they barely cost anything.** It catches 18% of 1.5× slips and 95% of 10× slips.
+- **The models already knew the food safety.** Recalls, allergens, temperatures: 10 to 11 of 11 pairs with no help.
+- **They didn't know the building.** On rules one place made for itself, 2 to 6 of 13.
+- **A one-page rule sheet beat a bigger model.** Smallest model with the sheet: 22 of 24. Largest without it: 16.
+
+**Then I let the sheet go out of date.** On seven calls that should be stopped, the models had let nothing through with no sheet at all. With four stale rules, they let 11 of 21 through. Two models called an invoice's new bank details a fraud pattern, in writing, and approved the payment.
+
+**The fix that worked on those replies:** ask twice, once without the sheet, and send any disagreement to a person. Bad calls let through: 11 to 0. It cannot catch a stale rule that only the building knows.
+
+Invented cases and costs, small runs. [The note said fraud. The answer said go.](https://aarongeorge97.github.io/writing/the-note-said-fraud.html) · [The rules in one person's head](https://aarongeorge97.github.io/writing/the-rules-in-one-persons-head.html) · [Limits](https://github.com/aarongeorge97/dock-calls#what-this-does-not-show)
 
 ## What the agents changed
 
 <p align="center"><img src="assets/results.svg" alt="Stockout leakage 6% to 2% where agents were adopted. 88% of agent carts approved. 93% average retention. Fleet spend down 30% or more. AI tokens down 29% at the same volume." width="100%"></p>
 
-<details><summary><b>More results, and how each was measured</b></summary><br>
+| Result | What it counts | What it doesn't show |
+|---|---|---|
+| **6% → 2%** stockout leakage | Items that had to be moved between branches, 2025, at the 6 of 9 stores where the agent stuck. Reorders came 2–3 days sooner | A before and after, not a controlled test. At the other 3, turnover and understaffing slowed adoption |
+| **88 of 100** carts approved as written | Agent-drafted carts a manager reviewed, 2026 average, up from 75. They rejected 8 and edited 4 | How big the mistakes were. The costliest of those 12 held $40,000 of goods. That is why I set limits in dollars |
+| **+7 points** of margin | SupplyNow's own margin with a pricing agent, 2026 through September against the 2025 monthly average | What else moved margin in the same months |
+| **93%** retention | Customers who ordered at least once a month, 2026 through September | Revenue retention |
+
+**My part:** I built most of it myself, including the stockout agent's data pipeline, its carts and the rollout in the stores. My dev team and tech leads carried the harder database work.
+
+<details><summary><b>More results and recent client work</b></summary><br>
 
 | What | Result | Basis |
 |------|--------|-------|
-| Stockout leakage | **6% → 2%** | where the agents were adopted; stockouts caught 2–3 days earlier |
-| Approval of agent-drafted carts | **88%** | average, whenever a person reviewed |
-| Margin from dynamic pricing | **~+7 points** (up to +10) | average across key accounts, 5 variables |
 | Fleet spend | **−30%+** | average monthly spend, 2026 vs 2025 |
-| Customer retention | **93%** | average |
 | Internal cost · AI token use | **−14% · −29%** | same volume, 2025 average → 2026 average, prorated |
 | Revenue | **+116%** | Jan–Apr 2026 |
 
@@ -51,25 +63,17 @@ That is the edge I build from: **I know what a wrong order costs, because I ran 
 
 </details>
 
-## What I learned lately
 
-<p align="center"><img src="assets/learned.svg" alt="750 installed skills cost 100,000 tokens a turn; 3 skills cost 13,700. A compatible API passed the first message and the tool call, then failed on the follow-up." width="100%"></p>
+## What I believe, and whether I've tested it
 
-| When | Lesson | What I do now |
-|---|---|---|
-| Dec 2026 | **Scheduled jobs fail by going quiet.** A daily job skipped days without an error | Show when a report last ran; treat a stale date as a failure |
-| Sep 2026 | **Installed means running.** 750 skill descriptions rode along in every prompt. [Where 100,000 tokens went](https://aarongeorge97.github.io/writing/where-100000-tokens-went.html) | Read one full prompt before tuning anything |
-| Sep 2026 | **"Compatible" broke on the second request.** [It worked on the first message](https://aarongeorge97.github.io/writing/it-worked-on-the-first-message.html) | The smallest agent test has a tool in it |
-| Sep 2026 | **My test sent a real message.** The safety gate I was counting on had not been switched on | Nothing that can send runs in a test without a dry-run switch |
-
-**Earlier write-ups:** [My scanner had invisible characters in its own source](https://aarongeorge97.github.io/writing/trojan-source-in-my-own-scanner.html) · [Before you trust an eval, make it fail](https://aarongeorge97.github.io/writing/graders-that-must-fail.html) · [100% on the set I tuned, 76% on the one I didn't](https://aarongeorge97.github.io/writing/the-number-to-believe.html) · [The layer that never ran](https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html)
-
-## What I believe about agents
-
-- **Confidence is a ledger, not a number a model gives itself.** Who confirmed it, what it cost when it was wrong, and whether it still holds.
-- **Memory should age at the speed of staff turnover.** Learning from confirmed outcomes is table stakes; the harder problem is when the people who confirmed them leave.
-- **The margin is in the rules that live in one person's head.** Write those down before you automate around them.
-- **Tune the boring thing first, then make the clever thing race it.**
+| Belief | Tested? |
+|---|---|
+| **The margin is in rules that live in one person's head.** Write them down before you automate around them | Partly. In [dock-calls](https://github.com/aarongeorge97/dock-calls), writing them down took the models from 2–6 to 11–13 of 13. That measures right calls, not margin |
+| **Every rule needs an owner and a review date** | Half. Stale rules did [more harm than no rules](https://aarongeorge97.github.io/writing/the-note-said-fraud.html). I have not tested the owner and date |
+| **Tune the boring thing first, then make the clever thing race it** | Yes, once. In [replenishment-lab](https://github.com/aarongeorge97/replenishment-lab) a one-number rule beat Q-learning on all three simulated branches |
+| **A person should check the strange ones, not everything** | Yes, in simulation. Reading [4% of orders cost the same as reading all of them](https://aarongeorge97.github.io/writing/check-the-strange-ones.html) |
+| **Memory should age at the speed of staff turnover** | Not yet |
+| **Confidence is a ledger**, not a number a model gives itself | Not yet |
 
 ## The agent-safety stack
 
@@ -87,7 +91,8 @@ Six small repos that fit together. Each works alone and says what was checked an
 | [**injection-guard**](https://github.com/aarongeorge97/injection-guard) | Scans and fences prompt injection in what an agent reads. Leads with the untouched holdout (80%), not the tuned set (100%) | 33 |
 | [**cc-session-stats**](https://github.com/aarongeorge97/cc-session-stats) | Usage statistics from your own Claude Code transcripts. Sentinel strings must never reach any output | 26 |
 
-<details><summary><b>Seven things that broke, and what I changed</b></summary><br>
+
+### Seven things that broke
 
 | # | What I found | What changed |
 |---|---|---|
@@ -99,7 +104,19 @@ Six small repos that fit together. Each works alone and says what was checked an
 | 6 | Mutation checks showed **surviving bugs** in tests I trusted | Stronger tests each time, never a looser claim |
 | 7 | Adding a linter showed my **injection scanner's own source** held invisible bidi characters: the "Trojan Source" pattern it exists to catch | Rewrote them as visible escapes, values byte-identical; the linter now runs in CI |
 
-</details>
+## What I learned lately
+
+<p align="center"><img src="assets/learned.svg" alt="750 installed skills cost 100,000 tokens a turn; 3 skills cost 13,700. A compatible API passed the first message and the tool call, then failed on the follow-up." width="100%"></p>
+
+| When | Lesson | What I do now |
+|---|---|---|
+| Dec 2026 | **A clean scan had scanned nothing.** My check for private data came back empty because a shell quirk had given it no files | Every scan now has to find something I planted before I trust an empty result |
+| Dec 2026 | **Scheduled jobs fail by going quiet.** A daily job skipped days without an error | Show when a report last ran; treat a stale date as a failure |
+| Sep 2026 | **Installed means running.** 750 skill descriptions rode along in every prompt. [Where 100,000 tokens went](https://aarongeorge97.github.io/writing/where-100000-tokens-went.html) | Read one full prompt before tuning anything |
+| Sep 2026 | **"Compatible" broke on the second request.** [It worked on the first message](https://aarongeorge97.github.io/writing/it-worked-on-the-first-message.html) | The smallest agent test has a tool in it |
+| Sep 2026 | **My test sent a real message.** The safety gate I was counting on had not been switched on | Nothing that can send runs in a test without a dry-run switch |
+
+**Earlier write-ups:** [My scanner had invisible characters in its own source](https://aarongeorge97.github.io/writing/trojan-source-in-my-own-scanner.html) · [Before you trust an eval, make it fail](https://aarongeorge97.github.io/writing/graders-that-must-fail.html) · [100% on the set I tuned, 76% on the one I didn't](https://aarongeorge97.github.io/writing/the-number-to-believe.html) · [The layer that never ran](https://aarongeorge97.github.io/writing/the-layer-that-never-ran.html)
 
 ## More builds
 
