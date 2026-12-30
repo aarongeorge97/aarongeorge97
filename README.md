@@ -155,6 +155,8 @@ The commits are in order in [dock-calls](https://github.com/aarongeorge97/dock-c
 
 | Repo | What it is |
 |---|---|
+| [**scheduled-agent-checks**](https://github.com/aarongeorge97/scheduled-agent-checks) | Six checks for an agent that runs on a timer, each written after one went quietly wrong. 31 tests |
+| [**publish-gate**](https://github.com/aarongeorge97/publish-gate) | The check that runs before an agent pushes: private names, secrets, dead links, commit identity. It must first catch a planted test sentence. 18 tests |
 | [**shop-booking-engine**](https://github.com/aarongeorge97/shop-booking-engine) | A dependency-free booking engine: timezone-correct availability, no double-booking, idempotent no-show fees, consent-aware messaging. 31 tests |
 | [**claude-skill-principal-audit**](https://github.com/aarongeorge97/claude-skill-principal-audit) | A Claude Code skill for four-phase audits where every finding needs a `file:line` citation |
 
@@ -175,7 +177,7 @@ This ran in production at SupplyNow. The code and data are confidential, so ther
 ## Change log
 
 <!-- CYCLE:START -->
-**Dec 30, 2026.** A [paired test](https://github.com/aarongeorge97/dock-calls#is-the-difference-real) for the dock results, a [check for your own rule sheet](https://github.com/aarongeorge97/dock-calls#check-your-own-rule-sheet), the planted-bug check in CI, and [six checks before you schedule an agent](https://aarongeorge97.github.io/writing/before-you-schedule-an-agent.html). [All ten changes](log/2026-12-30.md)
+**Dec 30, 2026.** Two new repos: [scheduled-agent-checks](https://github.com/aarongeorge97/scheduled-agent-checks) and [publish-gate](https://github.com/aarongeorge97/publish-gate). A [paired test](https://github.com/aarongeorge97/dock-calls#is-the-difference-real) for the dock results, a [check for your own rule sheet](https://github.com/aarongeorge97/dock-calls#check-your-own-rule-sheet), and a [mutation score](https://github.com/aarongeorge97/injection-guard/blob/main/docs/mutation.md) for injection-guard that came in below what I expected. [All the changes](log/2026-12-30.md)
 <!-- CYCLE:END -->
 
 ## Now
