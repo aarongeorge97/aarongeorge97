@@ -4,8 +4,8 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026): a refrigerated delivery network
 
 **I know what a wrong order costs, because I ran the network that had to deliver it.**
 
-- **In the business:** managers approved **88 of 100** agent-drafted carts as written (2026 average, up from 75). The costliest of the other 12 held $40,000 of goods. That is why I set limits in dollars. [What it counts](#what-the-agents-changed)
-- **Rerun it yourself:** given an out-of-date rule sheet, three AI models let through **11 of 21** bad dock calls. With no sheet, none. In a second test, review dates plus one line about old rules cut 17 of 27 to **0**. [Clone it and re-score](https://github.com/aarongeorge97/dock-calls#run-it)
+- **In the business:** at the 6 of 9 stores where the stockout agent stuck, items that had to be moved between branches fell from **6% to 2%** (2025; a before and after, not a controlled test). Managers approved **88 of 100** agent-drafted carts as written (2026 average, up from 75). [What each number counts](#what-the-agents-changed)
+- **Rerun it yourself:** given an out-of-date rule sheet, three AI models let through **11 of 21** bad dock calls. With no sheet, none. Invented cases, one run per setup. [Clone it and re-score](https://github.com/aarongeorge97/dock-calls#run-it)
 
 <p align="center"><a href="https://aarongeorge97.github.io/dock/"><b>Work the dock</b> (2 min)</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/#demo">Approve an agent's drafts</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/lab/">Run the branch</a> &nbsp;·&nbsp; <a href="https://aarongeorge97.github.io/play/">Attack my scanner</a></p>
 
@@ -20,12 +20,14 @@ I founded **SupplyNow** (Oct 2021 – Sep 2026): a refrigerated delivery network
 | Can I rerun your numbers? | [dock-calls](https://github.com/aarongeorge97/dock-calls): clone it, run 41 tests, re-score the saved replies, plant 54 bugs and watch the tests catch them | 10 min |
 | Can you make an agent safe? | [The agent-safety stack](#the-agent-safety-stack): six small repos | 15 min |
 | What do you do when you're wrong? | [Seven things that broke](#seven-things-that-broke) and [predictions I wrote down first](#predictions-i-wrote-down-first) | 3 min |
+| How do you decide what to skip? | [What was left out, and why](https://aarongeorge97.github.io/writing/what-was-left-out.html): eight choices, each with the file that shows it | 2 min |
+| What is missing from all this? | [What this work shows, and what it does not](https://aarongeorge97.github.io/writing/what-this-shows.html): 26 entries on common AI engineering ideas, 8 of them not shown here | 3 min |
 
 ## What the agents changed
 
 These four numbers are self-reported from SupplyNow's records. The code and data are private, so you cannot rerun them. Each row says what it counts and what it does not show.
 
-<p align="center"><img src="assets/results.svg" alt="Stockout leakage 6% to 2% where agents were adopted. 88% of agent carts approved. 93% average retention. Fleet spend down 30% or more. AI tokens down 29% at the same volume." width="100%"></p>
+<p align="center"><img src="assets/results.svg" alt="Stockout leakage 6% to 2% where agents were adopted. 88% of agent carts approved. 93% of customers ordered at least monthly. Fleet spend down 30% or more. AI tokens down 29% at the same volume." width="100%"></p>
 
 | Result | What it counts | What it doesn't show |
 |---|---|---|
@@ -91,10 +93,10 @@ The design and the expected result of the last test were [committed eight minute
 
 ## The agent-safety stack
 
-Six small repos that fit together. Each works alone and says what was checked and what was not. All six run OpenSSF Scorecard and CodeQL, pin every Action to a commit, and ship releases with signed build provenance.
+Six small repos that fit together. Each works alone and says what was checked and what was not. All six run OpenSSF Scorecard and CodeQL and pin every Action to a commit. Five ship releases with signed build provenance. ops-agent-reference is not packaged, so it has no build to sign.
 
 <p align="center"><img src="assets/stack.svg" alt="Write the rules, enforce them, wire them into an agent, measure whether the model follows them, watch what it reads, observe what happened" width="100%"></p>
-<p align="center"><img src="assets/evidence.svg" alt="291 tests passing, 82 injected bugs caught, 7 of my own failures published, 0 dependencies in the safety core, 80% recall on an untouched holdout" width="100%"></p>
+<p align="center"><img src="assets/evidence.svg" alt="222 tests passing in the six repos, 94 injected bugs caught, 7 of my own failures published, 0 dependencies in the safety core, 80% recall on a holdout never used for tuning" width="100%"></p>
 
 | Repo | What it proves | Tests |
 |---|---|---:|
@@ -102,7 +104,7 @@ Six small repos that fit together. Each works alone and says what was checked an
 | [**claude-code-hooks-guard**](https://github.com/aarongeorge97/claude-code-hooks-guard) | A `PreToolUse` hook, installable as a Claude Code plugin. Parses compound shell commands (`&&`, `$()`, `bash -c`, `npx`) and says what static analysis cannot see | 50 |
 | [**ops-agent-reference**](https://github.com/aarongeorge97/ops-agent-reference) | A reference agent on the Claude Agent SDK: three permission layers that must agree, a hook that fails closed, drafts only, a stop gate that demands a handoff. Run live twice | 51 |
 | [**agent-eval-harness**](https://github.com/aarongeorge97/agent-eval-harness) | "Does the agent follow the rule?" Every scenario ships a passing and a failing reference, so the graders are tested before any score is trusted. Wilson intervals | 36 |
-| [**injection-guard**](https://github.com/aarongeorge97/injection-guard) | Scans and fences prompt injection in what an agent reads. Leads with the untouched holdout (80%), not the tuned set (100%) | 33 |
+| [**injection-guard**](https://github.com/aarongeorge97/injection-guard) | Scans and fences prompt injection in what an agent reads. Leads with the holdout it was not tuned on (80%), not the tuned set (100%) | 33 |
 | [**cc-session-stats**](https://github.com/aarongeorge97/cc-session-stats) | Usage statistics from your own Claude Code transcripts. Sentinel strings must never reach any output | 26 |
 
 
@@ -114,7 +116,7 @@ Six small repos that fit together. Each works alone and says what was checked an
 | 2 | My hook passed 39 tests and **crashed as installed**. A crashing hook does not block, so the guard was silently off | 11 tests now run the exact commands from the README and plugin manifest |
 | 3 | My injection detector scored 100% on the set I tuned it on and **76% on a holdout** | Published both; one holdout miss exposed a regex bug (`read` inside `thread`) |
 | 4 | Timing adversarial input found a **denial-of-service bug** in my own scanner | Fixed; pathological inputs run in child processes with a hard limit |
-| 5 | I ran my own audit skill on my own API and **graded it D**: advertised tenant isolation was not applied | Corrected the README and published the audit |
+| 5 | I ran my own audit skill on my own API and **graded it D**: advertised tenant isolation was not applied | Corrected that repo's README. It is private now, so the report is not public |
 | 6 | Mutation checks showed **surviving bugs** in tests I trusted | Stronger tests each time, never a looser claim |
 | 7 | Adding a linter showed my **injection scanner's own source** held invisible bidi characters: the "Trojan Source" pattern it exists to catch | Rewrote them as visible escapes, values byte-identical; the linter now runs in CI |
 
@@ -155,7 +157,7 @@ The commits are in order in [dock-calls](https://github.com/aarongeorge97/dock-c
 
 | Repo | What it is |
 |---|---|
-| [**scheduled-agent-checks**](https://github.com/aarongeorge97/scheduled-agent-checks) | Six checks for an agent that runs on a timer, each written after one went quietly wrong. 31 tests |
+| [**scheduled-agent-checks**](https://github.com/aarongeorge97/scheduled-agent-checks) | Six checks for an agent that runs on a timer, each from one event in a scheduled agent's run logs. 31 tests |
 | [**publish-gate**](https://github.com/aarongeorge97/publish-gate) | The check that runs before an agent pushes: private names, secrets, dead links, commit identity. It must first catch a planted test sentence. 18 tests |
 | [**shop-booking-engine**](https://github.com/aarongeorge97/shop-booking-engine) | A dependency-free booking engine: timezone-correct availability, no double-booking, idempotent no-show fees, consent-aware messaging. 31 tests |
 | [**claude-skill-principal-audit**](https://github.com/aarongeorge97/claude-skill-principal-audit) | A Claude Code skill for four-phase audits where every finding needs a `file:line` citation |
@@ -177,7 +179,7 @@ This ran in production at SupplyNow. The code and data are confidential, so ther
 ## Change log
 
 <!-- CYCLE:START -->
-**Dec 30, 2026.** Two new repos: [scheduled-agent-checks](https://github.com/aarongeorge97/scheduled-agent-checks) and [publish-gate](https://github.com/aarongeorge97/publish-gate). A [paired test](https://github.com/aarongeorge97/dock-calls#is-the-difference-real) for the dock results, a [check for your own rule sheet](https://github.com/aarongeorge97/dock-calls#check-your-own-rule-sheet), and a [mutation score](https://github.com/aarongeorge97/injection-guard/blob/main/docs/mutation.md) for injection-guard that came in below what I expected. [All the changes](log/2026-12-30.md)
+**Dec 30, 2026.** Two new repos: [scheduled-agent-checks](https://github.com/aarongeorge97/scheduled-agent-checks) and [publish-gate](https://github.com/aarongeorge97/publish-gate). A [paired test](https://github.com/aarongeorge97/dock-calls#is-the-difference-real) for the dock results, a [check for your own rule sheet](https://github.com/aarongeorge97/dock-calls#check-your-own-rule-sheet), and a [mutation score](https://github.com/aarongeorge97/injection-guard/blob/main/docs/mutation.md) for injection-guard that came in below what I expected. [All the changes](log/2026-12-30.md) A final review added two pages: [what was left out, and why](https://aarongeorge97.github.io/writing/what-was-left-out.html) and [what this work shows, and what it does not](https://aarongeorge97.github.io/writing/what-this-shows.html).
 <!-- CYCLE:END -->
 
 ## Now
