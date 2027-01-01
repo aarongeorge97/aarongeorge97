@@ -187,11 +187,11 @@ This ran in production at SupplyNow. The code and data are confidential, so ther
 <!-- NOW:START -->
 | Latest releases | Latest changes |
 |---|---|
-| [dock-calls v0.4.1](https://github.com/aarongeorge97/dock-calls/releases/tag/v0.4.1) · yesterday | **[claude-code-hooks-guard](https://github.com/aarongeorge97/claude-code-hooks-guard)** Update CodeQL action pin · yesterday |
-| [injection-guard v0.1.2](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.2) · 20 days ago | **[fleet-asset-audit](https://github.com/aarongeorge97/fleet-asset-audit)** Add a README and a license · yesterday |
-| [cc-session-stats v0.1.1](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.1) · 20 days ago | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Round example figures; update CodeQL action pin · yesterday |
-| [injection-guard v0.1.1](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.1) · 20 days ago | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** Plainer mutation notes, rounder example figures; update C… · yesterday |
-| [agent-eval-harness v0.1.1](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.1) · 20 days ago | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Fix a crash on Python 3.9 and test it in CI; update CodeQ… · yesterday |
+| [dock-calls v0.4.1](https://github.com/aarongeorge97/dock-calls/releases/tag/v0.4.1) · 2 days ago | **[claude-code-hooks-guard](https://github.com/aarongeorge97/claude-code-hooks-guard)** Update CodeQL action pin · 2 days ago |
+| [injection-guard v0.1.2](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.2) · 21 days ago | **[fleet-asset-audit](https://github.com/aarongeorge97/fleet-asset-audit)** Add a README and a license · 2 days ago |
+| [cc-session-stats v0.1.1](https://github.com/aarongeorge97/cc-session-stats/releases/tag/v0.1.1) · 21 days ago | **[agent-eval-harness](https://github.com/aarongeorge97/agent-eval-harness)** Round example figures; update CodeQL action pin · 2 days ago |
+| [injection-guard v0.1.1](https://github.com/aarongeorge97/injection-guard/releases/tag/v0.1.1) · 21 days ago | **[injection-guard](https://github.com/aarongeorge97/injection-guard)** Plainer mutation notes, rounder example figures; update C… · 2 days ago |
+| [agent-eval-harness v0.1.1](https://github.com/aarongeorge97/agent-eval-harness/releases/tag/v0.1.1) · 21 days ago | **[cc-session-stats](https://github.com/aarongeorge97/cc-session-stats)** Fix a crash on Python 3.9 and test it in CI; update CodeQ… · 2 days ago |
 
-<sub>Updated Dec 31, 2026 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
+<sub>Updated Jan 01, 2027 by a scheduled GitHub Action reading the GitHub API ([script](scripts/now.py)).</sub>
 <!-- NOW:END -->
